@@ -1,11 +1,19 @@
-# Centrex
+# Centrex: MCP server for Genesys Cloud
 
-Centrex lets an AI agent operate the Genesys Cloud™ Platform API through six actions: `search`, `describe`,
-`execute`, `plan`, `apply` and `status`. Reads run directly. Every write goes through a plan a person can see,
-then an apply of that plan that a person approves.
+Centrex is an MCP server for Genesys Cloud™ that lets Claude, GitHub Copilot and other AI assistants read your
+org and change it safely: every write is a plan you approve first.
+
+It works through six actions on the Genesys Cloud Platform API: `search`, `describe`, `execute`, `plan`,
+`apply` and `status`. Reads run directly. Every write goes through a plan a person can see, then an apply of
+that plan that a person approves.
 
 It is a command (`centrex`) and an MCP server (`centrex mcp`) in one npm package:
 [centrex on npm](https://www.npmjs.com/package/centrex).
+
+**Website:** [goateddev.com/centrex](https://goateddev.com/centrex/) ·
+[MCP server for Genesys Cloud](https://goateddev.com/centrex/mcp-server/) ·
+[Safe writes: plan, approve, apply](https://goateddev.com/centrex/safe-writes/) ·
+En español: [goateddev.com/es/centrex](https://goateddev.com/es/centrex/)
 
 This repository holds the documentation and the issue tracker. The source code is not public.
 
@@ -83,6 +91,8 @@ The details are in [docs/writing-safely.md](docs/writing-safely.md).
 
 ## Documentation
 
+- [Website: Centrex, the MCP server for Genesys Cloud](https://goateddev.com/centrex/)
+  ([en español](https://goateddev.com/es/centrex/))
 - [Writing safely: plan, then apply](docs/writing-safely.md), including Architect flow files
 - [Claude Code](docs/claude-code.md)
 - [GitHub Copilot](docs/github-copilot.md)

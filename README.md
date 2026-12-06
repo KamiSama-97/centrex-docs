@@ -13,6 +13,8 @@ It is a command (`centrex`) and an MCP server (`centrex mcp`) in one npm package
 **Website:** [goateddev.com/centrex](https://goateddev.com/centrex/) ·
 [MCP server for Genesys Cloud](https://goateddev.com/centrex/mcp-server/) ·
 [Safe writes: plan, approve, apply](https://goateddev.com/centrex/safe-writes/) ·
+[Use Claude with Genesys Cloud](https://goateddev.com/centrex/claude/) ·
+[Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/) ·
 En español: [goateddev.com/es/centrex](https://goateddev.com/es/centrex/)
 
 This repository holds the documentation and the issue tracker. The source code is not public.
@@ -40,11 +42,11 @@ claude mcp add centrex \
   -- npx -y centrex mcp
 ```
 
-| Client | Guide | State |
-|---|---|---|
-| Claude Code | [docs/claude-code.md](docs/claude-code.md) | Supported |
-| GitHub Copilot in VS Code | [docs/github-copilot.md](docs/github-copilot.md) | In testing |
-| Devin (Local and CLI) | [docs/devin.md](docs/devin.md) | In testing |
+| Client | Guide | Step-by-step guide | State |
+|---|---|---|---|
+| Claude Code | [docs/claude-code.md](docs/claude-code.md) | [Use Claude with Genesys Cloud](https://goateddev.com/centrex/claude/) ([en español](https://goateddev.com/es/centrex/claude/)) | Supported |
+| GitHub Copilot in VS Code | [docs/github-copilot.md](docs/github-copilot.md) | [Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/) ([en español](https://goateddev.com/es/centrex/github-copilot/)) | In testing |
+| Devin (Local and CLI) | [docs/devin.md](docs/devin.md) | | In testing |
 
 Centrex signs in with an OAuth client of your org (Client Credentials grant). The agent can do only what the
 roles of that client allow.
@@ -93,6 +95,10 @@ The details are in [docs/writing-safely.md](docs/writing-safely.md).
 
 - [Website: Centrex, the MCP server for Genesys Cloud](https://goateddev.com/centrex/)
   ([en español](https://goateddev.com/es/centrex/))
+- [Use Claude with Genesys Cloud](https://goateddev.com/centrex/claude/), step by step
+  ([en español](https://goateddev.com/es/centrex/claude/))
+- [Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/), step by step
+  ([en español](https://goateddev.com/es/centrex/github-copilot/))
 - [Writing safely: plan, then apply](docs/writing-safely.md), including Architect flow files
 - [Claude Code](docs/claude-code.md)
 - [GitHub Copilot](docs/github-copilot.md)

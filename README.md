@@ -2,15 +2,42 @@
   <a href="https://goateddev.com/centrex/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/logo/centrex-logo-dark.png">
-      <img src="assets/logo/centrex-logo.png" alt="Centrex" width="320">
+      <img src="assets/logo/centrex-logo.png" alt="Centrex, the MCP server for Genesys Cloud" width="320">
     </picture>
   </a>
 </p>
 
-# Centrex: MCP server for Genesys Cloud
+<h1 align="center">Centrex: MCP server for Genesys Cloud</h1>
 
-Centrex is an MCP server for Genesys Cloud™ that lets Claude, GitHub Copilot and other AI assistants read your
-org and change it safely: every write is a plan you approve first.
+<p align="center">
+  <b>Let Claude, GitHub Copilot and other AI assistants work on your Genesys Cloud™ org, safely.</b><br>
+  They read your org directly. Every write is a plan you approve first.
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/centrex"><img src="https://img.shields.io/npm/v/centrex?color=ff4500&label=npm" alt="centrex on npm"></a>
+  <a href="https://www.npmjs.com/package/centrex"><img src="https://img.shields.io/node/v/centrex?color=ff4500" alt="Node.js 22 or later"></a>
+  <a href="https://glama.ai/mcp/servers/KamiSama-97/centrex-docs"><img src="https://glama.ai/mcp/servers/KamiSama-97/centrex-docs/badges/score.svg" alt="Centrex: MCP server for Genesys Cloud, quality and maintenance score on Glama"></a>
+</p>
+
+<p align="center">
+  <a href="https://goateddev.com/centrex/"><b>Website</b></a> ·
+  <a href="https://goateddev.com/centrex/docs/"><b>Documentation</b></a> ·
+  <a href="https://www.youtube.com/watch?v=RPSzSMO5p0I"><b>Demo video</b></a> ·
+  <a href="https://goateddev.com/centrex/blog/"><b>Blog</b></a> ·
+  <a href="https://goateddev.com/es/centrex/"><b>En español</b></a>
+</p>
+
+<p align="center">
+  <a href="https://goateddev.com/centrex/">
+    <img src="assets/readme/centrex-demo.gif" alt="Claude answers which roles a Genesys Cloud user has: Centrex searches the operation, describes it, reads the org and Claude shows a table of roles, divisions and permissions, and warns that two roles are redundant" width="880">
+  </a>
+</p>
+
+## What is Centrex
+
+Centrex is an MCP server (Model Context Protocol) for Genesys Cloud™. It lets Claude, GitHub Copilot and other
+AI assistants read your org and change it safely: every write is a plan you approve first.
 
 It works through six actions on the Genesys Cloud Platform API: `search`, `describe`, `execute`, `plan`,
 `apply` and `status`. Reads run directly. Every write goes through a plan a person can see, then an apply of
@@ -19,18 +46,55 @@ that plan that a person approves.
 It is a command (`centrex`) and an MCP server (`centrex mcp`) in one npm package:
 [centrex on npm](https://www.npmjs.com/package/centrex).
 
-**Website:** [goateddev.com/centrex](https://goateddev.com/centrex/) ·
-[MCP server for Genesys Cloud](https://goateddev.com/centrex/mcp-server/) ·
-[Safe writes: plan, approve, apply](https://goateddev.com/centrex/safe-writes/) ·
-[Use Claude with Genesys Cloud](https://goateddev.com/centrex/claude/) ·
-[Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/) ·
-En español: [goateddev.com/es/centrex](https://goateddev.com/es/centrex/)
-
 **Documentation:** [goateddev.com/centrex/docs](https://goateddev.com/centrex/docs/) is the main documentation,
 in English and Spanish ([en español](https://goateddev.com/es/centrex/docs/)). This repository holds its source
 and the issue tracker. The source code is not public.
 
-[![Centrex: MCP server for Genesys Cloud – quality and maintenance score on Glama](https://glama.ai/mcp/servers/KamiSama-97/centrex-docs/badges/score.svg)](https://glama.ai/mcp/servers/KamiSama-97/centrex-docs)
+## What you can ask
+
+You ask in your own words. The assistant finds the operations of the Genesys Cloud API, reads your org and
+answers with what it found. These are examples from the [website](https://goateddev.com/centrex/), with
+invented data.
+
+### "Yesterday a call waited 6 minutes and nobody answered. What happened?"
+
+The assistant follows the call through the Architect flow, the queue, the agent's status and the agent's
+routing skills, and names the step that failed.
+
+<p align="center">
+  <img src="assets/readme/chat-call-not-routed.png" alt="Claude troubleshoots a Genesys Cloud call that was not routed to an agent: the flow, the queue and the agent's status pass, and the agent lacks the routing skill the flow asks for" width="820">
+</p>
+
+### "Review this Architect flow and tell me what is wrong with it"
+
+<p align="center">
+  <img src="assets/readme/chat-flow-review.png" alt="Claude reviews a Genesys Cloud Architect flow with Centrex and lists four weak points: a data action with no failure path, a menu that hangs up, a schedule without holidays and a transfer that asks for a rare skill" width="820">
+</p>
+
+### "Give Marta the skill Voice"
+
+A write is a plan first. Here someone changed the same agent between the plan and the apply, so Centrex
+refuses and nothing is written.
+
+<p align="center">
+  <img src="assets/readme/chat-stale-plan.png" alt="Centrex refuses to apply a stale plan: the agent's routing skills changed after the plan, so nothing is written to the Genesys Cloud org" width="820">
+</p>
+
+More things to ask:
+
+- "Which roles does this user have, and in which divisions?"
+- "Show me every queue with no members."
+- "Create a queue called Weekend Support, and check first that it does not exist."
+  ([step by step](https://goateddev.com/centrex/blog/create-queue-with-claude/))
+- "Export this flow as YAML."
+
+## Watch the demo
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=RPSzSMO5p0I">
+    <img src="assets/readme/demo-video.jpg" alt="Watch on YouTube: Centrex demo, MCP server for Genesys Cloud with Claude and GitHub Copilot (safe writes)" width="720">
+  </a>
+</p>
 
 ## Install
 
@@ -90,6 +154,12 @@ centrex apply <planId>
 
 ## Why it is safe to hand to an agent
 
+<p align="center">
+  <a href="https://goateddev.com/centrex/safe-writes/">
+    <img src="assets/readme/safe-writes.jpg" alt="Safe writes in Centrex: no write without a plan, you approve each write, and a read-only mode with CENTREX_READ_ONLY=1" width="820">
+  </a>
+</p>
+
 - **No write without a plan.** `execute` refuses writes. `plan` writes nothing and shows the change. `apply` is
   the only action that writes.
 - **You approve each write.** The approval is your client's permission prompt on `apply`. Never put `apply` in
@@ -104,10 +174,39 @@ centrex apply <planId>
 
 The details are in [docs/writing-safely.md](docs/writing-safely.md).
 
+## Questions people ask
+
+**Is there an MCP server for Genesys Cloud?**
+Yes: Centrex. It gives an AI assistant the Genesys Cloud Platform API through six actions, with 3,301
+operations in its catalog.
+
+**Which AI assistants work with it?**
+Claude Code is supported. GitHub Copilot in VS Code and Devin are in testing. See
+[Connect it to your agent](#connect-it-to-your-agent).
+
+**Can the assistant change my org without asking?**
+No, unless you allow it. A write needs `apply`, and your client asks you before it runs `apply`. Keep `apply`
+out of every allow-list. With `CENTREX_READ_ONLY=1` no write is possible at all.
+
+**What can the assistant see and do?**
+Only what the roles of the OAuth client you give it allow.
+
+**Does my data leave my machine?**
+Centrex calls only your org's own region. It sends no telemetry.
+
+**Is it free?**
+It is free to install and use. The licence is proprietary and the source code is not public.
+
+**Does it replace CX as Code or Archy?**
+No. See [What Centrex is not](#what-centrex-is-not). It does export and publish Architect flow files without
+Archy: see [docs/writing-safely.md](docs/writing-safely.md).
+
 ## Documentation
 
 - [Website: Centrex, the MCP server for Genesys Cloud](https://goateddev.com/centrex/)
   ([en español](https://goateddev.com/es/centrex/))
+- [MCP server for Genesys Cloud: what Centrex covers and which clients work](https://goateddev.com/centrex/mcp-server/)
+- [Safe writes: plan, approve, apply](https://goateddev.com/centrex/safe-writes/)
 - [Use Claude with Genesys Cloud](https://goateddev.com/centrex/claude/), step by step
   ([en español](https://goateddev.com/es/centrex/claude/))
 - [Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/), step by step

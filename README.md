@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://goateddev.com/centrex/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo/centrex-logo-dark.png">
+      <img src="assets/logo/centrex-logo.png" alt="Centrex" width="320">
+    </picture>
+  </a>
+</p>
+
 # Centrex: MCP server for Genesys Cloud
 
 Centrex is an MCP server for Genesys Cloud™ that lets Claude, GitHub Copilot and other AI assistants read your

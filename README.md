@@ -21,6 +21,8 @@ En español: [goateddev.com/es/centrex](https://goateddev.com/es/centrex/)
 in English and Spanish ([en español](https://goateddev.com/es/centrex/docs/)). This repository holds its source
 and the issue tracker. The source code is not public.
 
+[![Centrex: MCP server for Genesys Cloud – quality and maintenance score on Glama](https://glama.ai/mcp/servers/KamiSama-97/centrex-docs/badges/score.svg)](https://glama.ai/mcp/servers/KamiSama-97/centrex-docs)
+
 ## Install
 
 Centrex needs Node.js 22 or later.

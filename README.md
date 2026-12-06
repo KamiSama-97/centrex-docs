@@ -17,7 +17,9 @@ It is a command (`centrex`) and an MCP server (`centrex mcp`) in one npm package
 [Use GitHub Copilot with Genesys Cloud](https://goateddev.com/centrex/github-copilot/) ·
 En español: [goateddev.com/es/centrex](https://goateddev.com/es/centrex/)
 
-This repository holds the documentation and the issue tracker. The source code is not public.
+**Documentation:** [goateddev.com/centrex/docs](https://goateddev.com/centrex/docs/) is the main documentation,
+in English and Spanish ([en español](https://goateddev.com/es/centrex/docs/)). This repository holds its source
+and the issue tracker. The source code is not public.
 
 ## Install
 
